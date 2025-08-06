@@ -1,0 +1,20 @@
+fontform = "fantasy"
+license = "OFL"
+published = 2016
+trademark = "Typefesse is a trademark of Océane Juvin."
+copyright = "Copyright (c) 2019, Océane Juvin <oceane-j@laposte.net>"
+foundry = "Velvetyne"
+family = "Typefesse"
+description = """\
+   Typefesse is a playful butt-shaped type family designed by Océane juvin and released by Velvetyne Type  Foundry. \
+
+ The letters are rendered in such a way that the reading is done through the folds of the body. Its three styles have been named in reference to the moon and its mysteries. \
+ 1. In Claire, flexibles bodies contort themselves to mime letters as bouncy curves. \
+ 2. In Obscure, roman capitals letters are interpreted as geometric black frames from where exuberant characters show up.\
+ 3. In Pleine, outline has disappeared and the resulting dark alphabet can be used in small sizes or as a layer to fill in the previous ones.\
+  """
+
+[[contributor]]
+name = "Océane Juvin"
+email = "http://oceane-j@laposte.net"
+website = "https://www.behance.net/oceane-jd737"
